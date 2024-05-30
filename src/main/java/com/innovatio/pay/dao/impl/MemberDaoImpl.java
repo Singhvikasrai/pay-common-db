@@ -54,7 +54,9 @@ public class MemberDaoImpl extends AbstractDao<User> implements MemberDao {
         criteria.select(user);
         criteria.where(builder.or(builder.equal(builder.lower(user.get("email")), builder.lower(builder.literal(userName))),
                 builder.equal(builder.lower(user.get("mobileNumber")), builder.lower(builder.literal(userName))),
-                builder.equal(builder.lower(user.get("employeeId")), builder.lower(builder.literal(userName)))));
+                builder.equal(builder.lower(user.get("employeeId")), builder.lower(builder.literal(userName))),
+                builder.equal(builder.lower(user.get("accountNumber")), builder.lower(builder.literal(userName))),
+                builder.equal(builder.lower(user.get("customerId")), builder.lower(builder.literal(userName)))));
         try {
             return manager.createQuery(criteria).getSingleResult();
         } catch (NoResultException e) {

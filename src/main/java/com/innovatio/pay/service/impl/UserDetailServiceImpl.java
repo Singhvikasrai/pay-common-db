@@ -44,7 +44,7 @@ public class UserDetailServiceImpl implements UserDetailsService {
     @Override
     public UserDetails loadUserByUsername(String userName) {
         LOGGER.info("Called : loadUserByUsername");
-        LOGGER.info("loadUserByUsername : Fetching User for email/mobileNumber {}", userName);
+        LOGGER.info("loadUserByUsername : Fetching user having unique number {}", userName);
         User user = memberDao.getUser(userName);
         if (user == null) {
             throw new UsernameNotFoundException(userName + " is not registered yet");
@@ -99,6 +99,8 @@ public class UserDetailServiceImpl implements UserDetailsService {
                 enabled, accountNonExpired, credentialsNonExpired, accountNonLocked, authorities);
         userInfo.setId(String.valueOf(user.getId()));
         userInfo.setEmployeeId(user.getEmployeeId());
+        userInfo.setAccountNumber(user.getAccountNumber());
+        userInfo.setCustomerId(user.getCustomerId());
         userInfo.setBank(user.getEntity() != null ? user.getEntity().getBank() : null);
         userInfo.setEntityId(user.getEntity() != null ? String.valueOf(user.getEntity().getId()) : null);
         userInfo.setFirstName(user.getFirstName());

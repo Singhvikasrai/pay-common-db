@@ -68,6 +68,9 @@ public class MemberDetailsServiceImpl implements MemberDetailsService {
         UserInfo userInfo = new UserInfo(userName, user.getPassword(), active, true, credentialsNonExpired, accountNonLocked, authorities);
         userInfo.setId(String.valueOf(user.getId()));
         userInfo.setEmployeeId(user.getEmployeeId());
+        userInfo.setAccountNumber(user.getAccountNumber());
+        userInfo.setCustomerId(user.getCustomerId());
+        userInfo.setEmployeeId(user.getEmployeeId());
         userInfo.setBank(user.getEntity() != null ? user.getEntity().getBank() : null);
         userInfo.setEntityId(user.getEntity() != null ? String.valueOf(user.getEntity().getId()) : null);
         userInfo.setFirstName(user.getFirstName());
