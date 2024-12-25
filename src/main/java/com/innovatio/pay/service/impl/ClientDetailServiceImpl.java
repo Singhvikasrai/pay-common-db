@@ -10,7 +10,7 @@ import org.springframework.cache.annotation.CacheEvict;
 import org.springframework.cache.annotation.Cacheable;
 import org.springframework.stereotype.Service;
 
-@Service("clientDetailService")
+@Service
 public class ClientDetailServiceImpl implements ClientDetailService {
 
     private static final Logger LOGGER = LoggerFactory.getLogger(ClientDetailServiceImpl.class);

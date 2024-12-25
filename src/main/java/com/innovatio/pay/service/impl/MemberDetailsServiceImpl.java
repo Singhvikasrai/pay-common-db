@@ -26,7 +26,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 @Transactional
-@Service("memberDetailsService")
+@Service
 public class MemberDetailsServiceImpl implements MemberDetailsService {
 
     private static final Logger LOGGER = LoggerFactory.getLogger(MemberDetailsServiceImpl.class);

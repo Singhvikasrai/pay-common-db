@@ -8,6 +8,7 @@ import com.innovatio.pay.model.Role;
 import com.innovatio.pay.model.RolePermission;
 import com.innovatio.pay.model.User;
 import com.innovatio.pay.model.UserRole;
+import com.innovatio.pay.service.UserDetailService;
 import org.apache.commons.collections4.CollectionUtils;
 import org.apache.commons.lang3.StringUtils;
 import org.slf4j.Logger;
@@ -16,7 +17,6 @@ import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.security.core.GrantedAuthority;
 import org.springframework.security.core.authority.SimpleGrantedAuthority;
 import org.springframework.security.core.userdetails.UserDetails;
-import org.springframework.security.core.userdetails.UserDetailsService;
 import org.springframework.security.core.userdetails.UsernameNotFoundException;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
@@ -30,8 +30,8 @@ import java.util.regex.Matcher;
 import java.util.regex.Pattern;
 
 @Transactional
-@Service("userDetailsService")
-public class UserDetailServiceImpl implements UserDetailsService {
+@Service
+public class UserDetailServiceImpl implements UserDetailService {
 
     private static final Logger LOGGER = LoggerFactory.getLogger(UserDetailServiceImpl.class);
 
