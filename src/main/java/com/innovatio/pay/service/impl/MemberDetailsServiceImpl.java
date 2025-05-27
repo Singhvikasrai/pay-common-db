@@ -37,7 +37,7 @@ public class MemberDetailsServiceImpl implements MemberDetailsService {
     @Override
     public UserDetails loadUserByUsername(String userName) {
         LOGGER.info("Called : loadUserByUsername");
-        LOGGER.debug("loadUserByUsername : Fetching User for emailId {}", userName);
+        LOGGER.info("loadUserByUsername : Fetching User for emailId {}", userName);
         User user = memberDao.getUserByEmailId(userName);
         if (user == null) {
             throw new UsernameNotFoundException(userName + " is not registered yet");
