@@ -43,8 +43,7 @@ public class UserDetailServiceImpl implements UserDetailService {
 
     @Override
     public UserDetails loadUserByUsername(String userName) {
-        LOGGER.info("Called : loadUserByUsername");
-        LOGGER.info("loadUserByUsername : Fetching user having unique number {}", userName);
+        LOGGER.info("loadUserByUsername : Fetching user having username {}", userName);
         User user = memberDao.getUser(userName);
         if (user == null) {
             throw new UsernameNotFoundException(userName + " is not registered yet");

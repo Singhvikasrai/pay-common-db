@@ -36,7 +36,6 @@ public class MemberDetailsServiceImpl implements MemberDetailsService {
 
     @Override
     public UserDetails loadUserByUsername(String userName) {
-        LOGGER.info("Called : loadUserByUsername");
         LOGGER.info("loadUserByUsername : Fetching User for emailId {}", userName);
         User user = memberDao.getUserByEmailId(userName);
         if (user == null) {
