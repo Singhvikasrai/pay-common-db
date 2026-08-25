@@ -1,7 +1,5 @@
-package com.innovatio.pay.dao.impl;
+package com.innovatio.pay.dao;
 
-import com.innovatio.pay.dao.AbstractDao;
-import com.innovatio.pay.dao.ClientDao;
 import com.innovatio.pay.model.Client;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;

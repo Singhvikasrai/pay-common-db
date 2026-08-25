@@ -1,8 +1,6 @@
-package com.innovatio.pay.dao.impl;
+package com.innovatio.pay.dao;
 
 import com.innovatio.pay.constants.Constants;
-import com.innovatio.pay.dao.AbstractDao;
-import com.innovatio.pay.dao.RoleDao;
 import com.innovatio.pay.model.Role;
 import org.apache.commons.lang3.StringUtils;
 import org.slf4j.Logger;

@@ -1,4 +1,4 @@
-package com.innovatio.pay.dao.impl;
+package com.innovatio.pay.dao;
 
 import com.innovatio.pay.dao.AbstractDao;
 import com.innovatio.pay.dao.LanguageDao;
